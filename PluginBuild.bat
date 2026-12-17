@@ -2,7 +2,7 @@
 setlocal
 
 :: ===== Constants =====
-set UE_PATH=B:\UnrealEngine\UE_5.8
+set UE_PATH=B:\UnrealEngine\UE_5.9
 set PROJECT_PATH=B:\Projects\XAIDemo
 set PLUGIN_NAME=XAI
 
