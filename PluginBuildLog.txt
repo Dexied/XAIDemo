@@ -971,3 +971,617 @@ Loading FilterPluginWin64.ini
 BUILD SUCCESSFUL
 AutomationTool executed for 0h 2m 47s
 AutomationTool exiting with ExitCode=0 (Success)
+Running AutomationTool...
+Using bundled DotNet SDK version: 10.0 win-x64
+Starting AutomationTool...
+Parsing command line: BuildPlugin -Plugin="B:\Projects\XAIDemo\Plugins\XAI\XAI.uplugin  " -Package=B:\Projects\XAIDemo\Builds\XAI -Rocket -2019
+Initializing script modules...
+Total script module initialization time: 0.58 s.
+Using B:\VisualStudio\Community\MSBuild\Current\Bin\MSBuild.exe
+Executing commands...
+Copying 333 file(s) using max 64 thread(s)
+Reading plugin from B:\Projects\XAIDemo\Builds\XAI\HostProject\Plugins\XAI\XAI.uplugin...
+Building plugin for host platforms: Win64
+Running: B:\UnrealEngine\UE_5.8\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.8\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealEditor Win64 Development -Project="B:\Projects\XAIDemo\Builds\XAI\HostProject\HostProject.uproject" -plugin="B:\Projects\XAIDemo\Builds\XAI\HostProject\Plugins\XAI\XAI.uplugin" -noubtmakefiles -manifest="B:\Projects\XAIDemo\Builds\XAI\HostProject\Saved\Manifest-UnrealEditor-Win64-Development.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealEditor-Win64-Development.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealEditor-Win64-Development.txt
+HostProject.uproject is has no code, but is being treated as a code-based project for platforms Android, IOS, Linux, Mac, TVOS, Win64 because: GameplayInsights plugin is disabled. Creating temporary .Target.cs files.
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+UbaServer - Listening on 0.0.0.0:1345
+Creating makefile for UnrealEditor (no existing makefile)
+UHT compiled-in object format Default
+Writing manifest to B:\Projects\XAIDemo\Builds\XAI\HostProject\Saved\Manifest-UnrealEditor-Win64-Development.xml
+Building UnrealEditor...
+===== Toolchain Information =====
+Using ISPC compiler (B:\UnrealEngine\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
+Using Visual Studio 14.44.35229 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from XAIEditor unity file: XAIEditor.cpp, XAITracerVisualizer.cpp
+[Adaptive Build] Excluded from XAI unity file: XAI.cpp, XAIActor.cpp, XAIAnimInstance.cpp, XAIAsyncAction.cpp, XAIFunctionLibrary.cpp, XAIGameViewportClient.cpp, XAIMovementComponent.cpp, XAINavigationQueryFilter.cpp, XAIProcessor.cpp, XAITaskObject.cpp, XAITickableTaskObject.cpp, XAIWorldSubsystem.cpp, XAIFollowToActorAsyncAction.cpp, XAIFollowToActorProcessor.cpp, XAIMoveToAsyncAction.cpp, XAIMoveToProcessor.cpp, XAIMoveTowardLocationAsyncAction.cpp, XAIMoveTowardLocationProcessor.cpp, XAISTT_DirectlyMoveInLocation.cpp, XAISTT_FindLocationInConeFromActor.cpp, XAISTT_FindLocationInConeFromLocation.cpp, XAISTT_FollowToActor.cpp, XAISTT_GetRandomLocation.cpp, XAISTT_HasPathToActor.cpp, XAISTT_HasPathToLocation.cpp, XAISTT_IsFollowingActor.cpp, XAISTT_IsMovingTo.cpp, XAISTT_IsMovingTowardLocation.cpp, XAISTT_IsOnNavigation.cpp, XAISTT_MoveTo.cpp, XAISTT_PauseActiveMovement.cpp, XAISTT_ProjectPointToNavigation.cpp, XAISTT_SetEnableAvoidance.cpp, XAISTT_SetMaxFlySpeed.cpp, XAISTT_SetMaxWalkSpeed.cpp, XAISTT_SetOrientRotationToMovement.cpp, XAISTT_StopActiveMovement.cpp, XAISTT_UnpauseActiveMovement.cpp, XAISTC_HasActiveMovement.cpp, XAISTC_HasFloor.cpp, XAISTC_IsActiveMovementPaused.cpp, XAISTC_IsFalling.cpp, XAISTC_IsFlying.cpp, XAISTC_IsFollowingActor.cpp, XAISTC_IsMovingTo.cpp, XAISTC_IsMovingTowardLocation.cpp, XAISTC_IsWalking.cpp
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 59 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 63.91 GB physical, 23.35 GB/67.91 GB committed
+  UBA Storage capacity 40 GB
+[1/59] Compile Resource [x64] Default.rc2
+[2/59] Compile Resource [x64] Default.rc2
+[3/59] Compile [x64] SharedPCH.UnrealEd.Cpp20.cpp
+[4/59] Compile [x64] XAI.cpp
+[5/59] Compile [x64] XAIAsyncAction.cpp
+[6/59] Compile [x64] XAIAnimInstance.cpp
+[7/59] Compile [x64] XAIFollowToActorAsyncAction.cpp
+[8/59] Compile [x64] XAIFollowToActorProcessor.cpp
+[9/59] Compile [x64] XAIGameViewportClient.cpp
+[10/59] Compile [x64] XAIMoveToAsyncAction.cpp
+[11/59] Compile [x64] Module.XAI.cpp
+[12/59] Compile [x64] XAIMoveToProcessor.cpp
+[13/59] Compile [x64] XAIMoveTowardLocationAsyncAction.cpp
+[14/59] Compile [x64] XAIMoveTowardLocationProcessor.cpp
+[15/59] Compile [x64] XAIMovementComponent.cpp
+[16/59] Compile [x64] XAIFunctionLibrary.cpp
+[17/59] Compile [x64] XAINavigationQueryFilter.cpp
+[18/59] Compile [x64] XAISTC_HasActiveMovement.cpp
+[19/59] Compile [x64] XAISTC_HasFloor.cpp
+[20/59] Compile [x64] XAIProcessor.cpp
+[21/59] Compile [x64] XAISTC_IsActiveMovementPaused.cpp
+[22/59] Compile [x64] XAISTC_IsFalling.cpp
+[23/59] Compile [x64] XAISTC_IsFlying.cpp
+[24/59] Compile [x64] XAIActor.cpp
+[25/59] Compile [x64] XAISTC_IsFollowingActor.cpp
+[26/59] Compile [x64] XAISTC_IsMovingTo.cpp
+[27/59] Compile [x64] XAISTC_IsMovingTowardLocation.cpp
+[28/59] Compile [x64] XAISTC_IsWalking.cpp
+[29/59] Compile [x64] XAISTT_DirectlyMoveInLocation.cpp
+[30/59] Compile [x64] XAISTT_FindLocationInConeFromActor.cpp
+[31/59] Compile [x64] XAISTT_FindLocationInConeFromLocation.cpp
+[32/59] Compile [x64] XAISTT_FollowToActor.cpp
+[33/59] Compile [x64] XAISTT_GetRandomLocation.cpp
+[34/59] Compile [x64] XAISTT_IsFollowingActor.cpp
+[35/59] Compile [x64] XAISTT_IsMovingTo.cpp
+[36/59] Compile [x64] XAISTT_HasPathToActor.cpp
+[37/59] Compile [x64] XAISTT_HasPathToLocation.cpp
+[38/59] Compile [x64] XAISTT_IsMovingTowardLocation.cpp
+[39/59] Compile [x64] XAISTT_IsOnNavigation.cpp
+[40/59] Compile [x64] XAISTT_MoveTo.cpp
+[41/59] Compile [x64] XAISTT_PauseActiveMovement.cpp
+[42/59] Compile [x64] XAISTT_SetMaxFlySpeed.cpp
+[43/59] Compile [x64] XAISTT_ProjectPointToNavigation.cpp
+[44/59] Compile [x64] XAISTT_SetMaxWalkSpeed.cpp
+[45/59] Compile [x64] XAISTT_SetEnableAvoidance.cpp
+[46/59] Compile [x64] XAISTT_SetOrientRotationToMovement.cpp
+[47/59] Compile [x64] XAITaskObject.cpp
+[48/59] Compile [x64] XAISTT_StopActiveMovement.cpp
+[49/59] Compile [x64] XAISTT_UnpauseActiveMovement.cpp
+[50/59] Compile [x64] XAITickableTaskObject.cpp
+[51/59] Compile [x64] Module.XAIEditor.cpp
+[52/59] Compile [x64] XAIEditor.cpp
+[53/59] Compile [x64] XAITracerVisualizer.cpp
+[54/59] Link [x64] UnrealEditor-XAIEditor.lib
+[55/59] Compile [x64] XAIWorldSubsystem.cpp
+[56/59] Link [x64] UnrealEditor-XAI.lib
+[57/59] Link [x64] UnrealEditor-XAIEditor.dll
+[58/59] Link [x64] UnrealEditor-XAI.dll
+[59/59] WriteMetadata UnrealEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 71.10 seconds
+Output binary: B:\UnrealEngine\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe
+
+Result: Succeeded
+Total execution time: 95.68 seconds
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 27.6kb
+Took 96,09s to run dotnet.exe, ExitCode=0
+Building plugin for target platforms: Win64
+Running: B:\UnrealEngine\UE_5.8\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.8\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealGame Win64 Development -Project="B:\Projects\XAIDemo\Builds\XAI\HostProject\HostProject.uproject" -plugin="B:\Projects\XAIDemo\Builds\XAI\HostProject\Plugins\XAI\XAI.uplugin" -noubtmakefiles -manifest="B:\Projects\XAIDemo\Builds\XAI\HostProject\Saved\Manifest-UnrealGame-Win64-Development.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Development.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Development.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+UbaServer - Listening on 0.0.0.0:1345
+Creating makefile for UnrealGame (no existing makefile)
+UHT compiled-in object format Default
+Writing manifest to B:\Projects\XAIDemo\Builds\XAI\HostProject\Saved\Manifest-UnrealGame-Win64-Development.xml
+Building UnrealGame...
+===== Toolchain Information =====
+Using ISPC compiler (B:\UnrealEngine\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
+Using Visual Studio 14.44.35229 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from XAI unity file: XAI.cpp, XAIActor.cpp, XAIAnimInstance.cpp, XAIAsyncAction.cpp, XAIFunctionLibrary.cpp, XAIGameViewportClient.cpp, XAIMovementComponent.cpp, XAINavigationQueryFilter.cpp, XAIProcessor.cpp, XAITaskObject.cpp, XAITickableTaskObject.cpp, XAIWorldSubsystem.cpp, XAIFollowToActorAsyncAction.cpp, XAIFollowToActorProcessor.cpp, XAIMoveToAsyncAction.cpp, XAIMoveToProcessor.cpp, XAIMoveTowardLocationAsyncAction.cpp, XAIMoveTowardLocationProcessor.cpp, XAISTT_DirectlyMoveInLocation.cpp, XAISTT_FindLocationInConeFromActor.cpp, XAISTT_FindLocationInConeFromLocation.cpp, XAISTT_FollowToActor.cpp, XAISTT_GetRandomLocation.cpp, XAISTT_HasPathToActor.cpp, XAISTT_HasPathToLocation.cpp, XAISTT_IsFollowingActor.cpp, XAISTT_IsMovingTo.cpp, XAISTT_IsMovingTowardLocation.cpp, XAISTT_IsOnNavigation.cpp, XAISTT_MoveTo.cpp, XAISTT_PauseActiveMovement.cpp, XAISTT_ProjectPointToNavigation.cpp, XAISTT_SetEnableAvoidance.cpp, XAISTT_SetMaxFlySpeed.cpp, XAISTT_SetMaxWalkSpeed.cpp, XAISTT_SetOrientRotationToMovement.cpp, XAISTT_StopActiveMovement.cpp, XAISTT_UnpauseActiveMovement.cpp, XAISTC_HasActiveMovement.cpp, XAISTC_HasFloor.cpp, XAISTC_IsActiveMovementPaused.cpp, XAISTC_IsFalling.cpp, XAISTC_IsFlying.cpp, XAISTC_IsFollowingActor.cpp, XAISTC_IsMovingTo.cpp, XAISTC_IsMovingTowardLocation.cpp, XAISTC_IsWalking.cpp
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 48 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 63.91 GB physical, 22.59 GB/67.91 GB committed
+  UBA Storage capacity 40 GB
+[1/48] Compile [x64] XAI.cpp
+[2/48] Compile [x64] XAIAsyncAction.cpp
+[3/48] Compile [x64] XAIFollowToActorAsyncAction.cpp
+[4/48] Compile [x64] XAIAnimInstance.cpp
+[5/48] Compile [x64] XAIFollowToActorProcessor.cpp
+[6/48] Compile [x64] XAIGameViewportClient.cpp
+[7/48] Compile [x64] XAIMoveToAsyncAction.cpp
+[8/48] Compile [x64] XAIMoveTowardLocationAsyncAction.cpp
+[9/48] Compile [x64] XAIFunctionLibrary.cpp
+[10/48] Compile [x64] XAIMoveTowardLocationProcessor.cpp
+[11/48] Compile [x64] Module.XAI.cpp
+[12/48] Compile [x64] XAIMoveToProcessor.cpp
+[13/48] Compile [x64] XAINavigationQueryFilter.cpp
+[14/48] Compile [x64] XAISTC_HasActiveMovement.cpp
+[15/48] Compile [x64] XAIMovementComponent.cpp
+[16/48] Compile [x64] XAIActor.cpp
+[17/48] Compile [x64] XAISTC_HasFloor.cpp
+[18/48] Compile [x64] XAISTC_IsActiveMovementPaused.cpp
+[19/48] Compile [x64] XAISTC_IsFalling.cpp
+[20/48] Compile [x64] XAIProcessor.cpp
+[21/48] Compile [x64] XAISTC_IsFlying.cpp
+[22/48] Compile [x64] XAISTC_IsFollowingActor.cpp
+[23/48] Compile [x64] XAISTC_IsMovingTo.cpp
+[24/48] Compile [x64] XAISTC_IsMovingTowardLocation.cpp
+[25/48] Compile [x64] XAISTC_IsWalking.cpp
+[26/48] Compile [x64] XAISTT_DirectlyMoveInLocation.cpp
+[27/48] Compile [x64] XAISTT_FindLocationInConeFromActor.cpp
+[28/48] Compile [x64] XAISTT_FindLocationInConeFromLocation.cpp
+[29/48] Compile [x64] XAISTT_FollowToActor.cpp
+[30/48] Compile [x64] XAISTT_GetRandomLocation.cpp
+[31/48] Compile [x64] XAISTT_IsFollowingActor.cpp
+[32/48] Compile [x64] XAISTT_HasPathToActor.cpp
+[33/48] Compile [x64] XAISTT_HasPathToLocation.cpp
+[34/48] Compile [x64] XAISTT_IsMovingTo.cpp
+[35/48] Compile [x64] XAISTT_IsMovingTowardLocation.cpp
+[36/48] Compile [x64] XAISTT_MoveTo.cpp
+[37/48] Compile [x64] XAISTT_IsOnNavigation.cpp
+[38/48] Compile [x64] XAISTT_PauseActiveMovement.cpp
+[39/48] Compile [x64] XAISTT_ProjectPointToNavigation.cpp
+[40/48] Compile [x64] XAISTT_SetMaxFlySpeed.cpp
+[41/48] Compile [x64] XAISTT_SetMaxWalkSpeed.cpp
+[42/48] Compile [x64] XAISTT_SetEnableAvoidance.cpp
+[43/48] Compile [x64] XAISTT_SetOrientRotationToMovement.cpp
+[44/48] Compile [x64] XAISTT_StopActiveMovement.cpp
+[45/48] Compile [x64] XAISTT_UnpauseActiveMovement.cpp
+[46/48] Compile [x64] XAITickableTaskObject.cpp
+[47/48] Compile [x64] XAITaskObject.cpp
+[48/48] Compile [x64] XAIWorldSubsystem.cpp
+
+Total time in Unreal Build Accelerator local executor: 74.10 seconds
+Output binary: B:\UnrealEngine\UE_5.8\Engine\Binaries\Win64\UnrealGame.exe
+
+Result: Succeeded
+Total execution time: 77.20 seconds
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 23.2kb
+Took 77,40s to run dotnet.exe, ExitCode=0
+Running: B:\UnrealEngine\UE_5.8\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.8\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealGame Win64 Shipping -Project="B:\Projects\XAIDemo\Builds\XAI\HostProject\HostProject.uproject" -plugin="B:\Projects\XAIDemo\Builds\XAI\HostProject\Plugins\XAI\XAI.uplugin" -noubtmakefiles -manifest="B:\Projects\XAIDemo\Builds\XAI\HostProject\Saved\Manifest-UnrealGame-Win64-Shipping.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Shipping.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Shipping.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+UbaServer - Listening on 0.0.0.0:1345
+Creating makefile for UnrealGame (no existing makefile)
+Writing manifest to B:\Projects\XAIDemo\Builds\XAI\HostProject\Saved\Manifest-UnrealGame-Win64-Shipping.xml
+Building UnrealGame...
+===== Toolchain Information =====
+Using ISPC compiler (B:\UnrealEngine\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
+Using Visual Studio 14.44.35229 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from XAI unity file: XAI.cpp, XAIActor.cpp, XAIAnimInstance.cpp, XAIAsyncAction.cpp, XAIFunctionLibrary.cpp, XAIGameViewportClient.cpp, XAIMovementComponent.cpp, XAINavigationQueryFilter.cpp, XAIProcessor.cpp, XAITaskObject.cpp, XAITickableTaskObject.cpp, XAIWorldSubsystem.cpp, XAIFollowToActorAsyncAction.cpp, XAIFollowToActorProcessor.cpp, XAIMoveToAsyncAction.cpp, XAIMoveToProcessor.cpp, XAIMoveTowardLocationAsyncAction.cpp, XAIMoveTowardLocationProcessor.cpp, XAISTT_DirectlyMoveInLocation.cpp, XAISTT_FindLocationInConeFromActor.cpp, XAISTT_FindLocationInConeFromLocation.cpp, XAISTT_FollowToActor.cpp, XAISTT_GetRandomLocation.cpp, XAISTT_HasPathToActor.cpp, XAISTT_HasPathToLocation.cpp, XAISTT_IsFollowingActor.cpp, XAISTT_IsMovingTo.cpp, XAISTT_IsMovingTowardLocation.cpp, XAISTT_IsOnNavigation.cpp, XAISTT_MoveTo.cpp, XAISTT_PauseActiveMovement.cpp, XAISTT_ProjectPointToNavigation.cpp, XAISTT_SetEnableAvoidance.cpp, XAISTT_SetMaxFlySpeed.cpp, XAISTT_SetMaxWalkSpeed.cpp, XAISTT_SetOrientRotationToMovement.cpp, XAISTT_StopActiveMovement.cpp, XAISTT_UnpauseActiveMovement.cpp, XAISTC_HasActiveMovement.cpp, XAISTC_HasFloor.cpp, XAISTC_IsActiveMovementPaused.cpp, XAISTC_IsFalling.cpp, XAISTC_IsFlying.cpp, XAISTC_IsFollowingActor.cpp, XAISTC_IsMovingTo.cpp, XAISTC_IsMovingTowardLocation.cpp, XAISTC_IsWalking.cpp
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 48 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 63.91 GB physical, 23.68 GB/67.91 GB committed
+  UBA Storage capacity 40 GB
+[1/48] Compile [x64] XAI.cpp
+[2/48] Compile [x64] XAIAsyncAction.cpp
+[3/48] Compile [x64] XAIAnimInstance.cpp
+[4/48] Compile [x64] XAIFollowToActorAsyncAction.cpp
+[5/48] Compile [x64] XAIFollowToActorProcessor.cpp
+[6/48] Compile [x64] XAIGameViewportClient.cpp
+[7/48] Compile [x64] XAIMoveToAsyncAction.cpp
+[8/48] Compile [x64] XAIMoveTowardLocationAsyncAction.cpp
+[9/48] Compile [x64] XAIFunctionLibrary.cpp
+[10/48] Compile [x64] XAIMoveTowardLocationProcessor.cpp
+[11/48] Compile [x64] XAIMoveToProcessor.cpp
+[12/48] Compile [x64] Module.XAI.cpp
+[13/48] Compile [x64] XAINavigationQueryFilter.cpp
+[14/48] Compile [x64] XAISTC_HasActiveMovement.cpp
+[15/48] Compile [x64] XAIActor.cpp
+[16/48] Compile [x64] XAIMovementComponent.cpp
+[17/48] Compile [x64] XAISTC_HasFloor.cpp
+[18/48] Compile [x64] XAISTC_IsActiveMovementPaused.cpp
+[19/48] Compile [x64] XAISTC_IsFalling.cpp
+[20/48] Compile [x64] XAIProcessor.cpp
+[21/48] Compile [x64] XAISTC_IsFlying.cpp
+[22/48] Compile [x64] XAISTC_IsFollowingActor.cpp
+[23/48] Compile [x64] XAISTC_IsMovingTo.cpp
+[24/48] Compile [x64] XAISTC_IsMovingTowardLocation.cpp
+[25/48] Compile [x64] XAISTC_IsWalking.cpp
+[26/48] Compile [x64] XAISTT_FindLocationInConeFromActor.cpp
+[27/48] Compile [x64] XAISTT_DirectlyMoveInLocation.cpp
+[28/48] Compile [x64] XAISTT_FindLocationInConeFromLocation.cpp
+[29/48] Compile [x64] XAISTT_FollowToActor.cpp
+[30/48] Compile [x64] XAISTT_GetRandomLocation.cpp
+[31/48] Compile [x64] XAISTT_IsFollowingActor.cpp
+[32/48] Compile [x64] XAISTT_HasPathToActor.cpp
+[33/48] Compile [x64] XAISTT_HasPathToLocation.cpp
+[34/48] Compile [x64] XAISTT_IsMovingTo.cpp
+[35/48] Compile [x64] XAISTT_IsMovingTowardLocation.cpp
+[36/48] Compile [x64] XAISTT_MoveTo.cpp
+[37/48] Compile [x64] XAISTT_IsOnNavigation.cpp
+[38/48] Compile [x64] XAISTT_PauseActiveMovement.cpp
+[39/48] Compile [x64] XAISTT_ProjectPointToNavigation.cpp
+[40/48] Compile [x64] XAISTT_SetMaxFlySpeed.cpp
+[41/48] Compile [x64] XAISTT_SetEnableAvoidance.cpp
+[42/48] Compile [x64] XAISTT_SetMaxWalkSpeed.cpp
+[43/48] Compile [x64] XAISTT_SetOrientRotationToMovement.cpp
+[44/48] Compile [x64] XAISTT_StopActiveMovement.cpp
+[45/48] Compile [x64] XAISTT_UnpauseActiveMovement.cpp
+[46/48] Compile [x64] XAITickableTaskObject.cpp
+[47/48] Compile [x64] XAITaskObject.cpp
+[48/48] Compile [x64] XAIWorldSubsystem.cpp
+
+Total time in Unreal Build Accelerator local executor: 53.92 seconds
+Output binary: B:\UnrealEngine\UE_5.8\Engine\Binaries\Win64\UnrealGame-Win64-Shipping.exe
+
+Result: Succeeded
+Total execution time: 55.64 seconds
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 21.0kb
+Took 55,83s to run dotnet.exe, ExitCode=0
+Reading filter rules from B:\Projects\XAIDemo\Builds\XAI\HostProject\Plugins\XAI\Config\FilterPlugin.ini
+Loading FilterPluginWin64.ini
+BUILD SUCCESSFUL
+AutomationTool executed for 0h 3m 56s
+AutomationTool exiting with ExitCode=0 (Success)
+Running AutomationTool...
+Using bundled DotNet SDK version: 10.0 win-x64
+Starting AutomationTool...
+Parsing command line: BuildPlugin -Plugin="B:\Projects\XAIDemo\Plugins\XAI\XAI.uplugin  " -Package=B:\Projects\XAIDemo\Builds\XAI -Rocket -2019
+Initializing script modules...
+Total script module initialization time: 0.18 s.
+Using B:\VisualStudio\Community\MSBuild\Current\Bin\MSBuild.exe
+Executing commands...
+Copying 340 file(s) using max 64 thread(s)
+Reading plugin from B:\Projects\XAIDemo\Builds\XAI\HostProject\Plugins\XAI\XAI.uplugin...
+Building plugin for host platforms: Win64
+Running: B:\UnrealEngine\UE_5.9\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.9\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealEditor Win64 Development -Project="B:\Projects\XAIDemo\Builds\XAI\HostProject\HostProject.uproject" -plugin="B:\Projects\XAIDemo\Builds\XAI\HostProject\Plugins\XAI\XAI.uplugin" -noubtmakefiles -manifest="B:\Projects\XAIDemo\Builds\XAI\HostProject\Saved\Manifest-UnrealEditor-Win64-Development.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealEditor-Win64-Development.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealEditor-Win64-Development.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+UbaServer - Listening on 0.0.0.0:1345
+Creating makefile for UnrealEditor (no existing makefile)
+Warning: Plugin 'Fab' does not list plugin 'ToolsetRegistry' as a dependency, but module 'FabToolset' depends on module 'ToolsetRegistry'.
+UHT compiled-in object format Default
+Writing manifest to B:\Projects\XAIDemo\Builds\XAI\HostProject\Saved\Manifest-UnrealEditor-Win64-Development.xml
+Building UnrealEditor...
+===== Toolchain Information =====
+Using ISPC compiler (B:\UnrealEngine\UE_5.9\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
+Using Visual Studio 14.44.35230 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from XAIEditor unity file: XAIEditor.cpp, XAITracerVisualizer.cpp
+[Adaptive Build] Excluded from XAI unity file: XAI.cpp, XAIActor.cpp, XAIAnimInstance.cpp, XAIAsyncAction.cpp, XAIFunctionLibrary.cpp, XAIGameViewportClient.cpp, XAIMovementComponent.cpp, XAINavigationQueryFilter.cpp, XAIProcessor.cpp, XAITaskObject.cpp, XAITickableTaskObject.cpp, XAIWorldSubsystem.cpp, XAIFollowToActorAsyncAction.cpp, XAIFollowToActorProcessor.cpp, XAIMoveToAsyncAction.cpp, XAIMoveToProcessor.cpp, XAIMoveTowardLocationAsyncAction.cpp, XAIMoveTowardLocationProcessor.cpp, XAISTT_DirectlyMoveInLocation.cpp, XAISTT_FindLocationInConeFromActor.cpp, XAISTT_FindLocationInConeFromLocation.cpp, XAISTT_FollowToActor.cpp, XAISTT_GetRandomLocation.cpp, XAISTT_HasPathToActor.cpp, XAISTT_HasPathToLocation.cpp, XAISTT_IsFollowingActor.cpp, XAISTT_IsMovingTo.cpp, XAISTT_IsMovingTowardLocation.cpp, XAISTT_IsOnNavigation.cpp, XAISTT_MoveTo.cpp, XAISTT_PauseActiveMovement.cpp, XAISTT_ProjectPointToNavigation.cpp, XAISTT_SetEnableAvoidance.cpp, XAISTT_SetMaxFlySpeed.cpp, XAISTT_SetMaxWalkSpeed.cpp, XAISTT_SetOrientRotationToMovement.cpp, XAISTT_StopActiveMovement.cpp, XAISTT_UnpauseActiveMovement.cpp, XAISTC_HasActiveMovement.cpp, XAISTC_HasFloor.cpp, XAISTC_IsActiveMovementPaused.cpp, XAISTC_IsFalling.cpp, XAISTC_IsFlying.cpp, XAISTC_IsFollowingActor.cpp, XAISTC_IsMovingTo.cpp, XAISTC_IsMovingTowardLocation.cpp, XAISTC_IsWalking.cpp
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 59 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 63.91 GB physical, 25.36 GB/67.91 GB committed
+  UBA Storage capacity 40 GB
+[1/59] Compile Resource [x64] Default.rc2
+[2/59] Compile Resource [x64] Default.rc2
+[3/59] Compile [x64] SharedPCH.UnrealEd.Cpp20.cpp
+[4/59] Compile [x64] XAIAsyncAction.cpp
+[5/59] Compile [x64] XAI.cpp
+[6/59] Compile [x64] XAIAnimInstance.cpp
+[7/59] Compile [x64] XAIFollowToActorAsyncAction.cpp
+[8/59] Compile [x64] XAIFollowToActorProcessor.cpp
+[9/59] Compile [x64] XAIGameViewportClient.cpp
+[10/59] Compile [x64] Module.XAI.cpp
+[11/59] Compile [x64] XAIMoveToAsyncAction.cpp
+[12/59] Compile [x64] XAIMoveToProcessor.cpp
+[13/59] Compile [x64] XAIMoveTowardLocationAsyncAction.cpp
+[14/59] Compile [x64] XAIMoveTowardLocationProcessor.cpp
+[15/59] Compile [x64] XAIMovementComponent.cpp
+[16/59] Compile [x64] XAIFunctionLibrary.cpp
+[17/59] Compile [x64] XAINavigationQueryFilter.cpp
+[18/59] Compile [x64] XAISTC_HasActiveMovement.cpp
+[19/59] Compile [x64] XAISTC_HasFloor.cpp
+[20/59] Compile [x64] XAISTC_IsActiveMovementPaused.cpp
+[21/59] Compile [x64] XAIProcessor.cpp
+[22/59] Compile [x64] XAISTC_IsFalling.cpp
+[23/59] Compile [x64] XAISTC_IsFlying.cpp
+[24/59] Compile [x64] XAIActor.cpp
+[25/59] Compile [x64] XAISTC_IsFollowingActor.cpp
+[26/59] Compile [x64] XAISTC_IsMovingTo.cpp
+[27/59] Compile [x64] XAISTC_IsMovingTowardLocation.cpp
+[28/59] Compile [x64] XAISTC_IsWalking.cpp
+[29/59] Compile [x64] XAISTT_DirectlyMoveInLocation.cpp
+[30/59] Compile [x64] XAISTT_FindLocationInConeFromActor.cpp
+[31/59] Compile [x64] XAISTT_FindLocationInConeFromLocation.cpp
+[32/59] Compile [x64] XAISTT_FollowToActor.cpp
+[33/59] Compile [x64] XAISTT_GetRandomLocation.cpp
+[34/59] Compile [x64] XAISTT_IsFollowingActor.cpp
+[35/59] Compile [x64] XAISTT_IsMovingTo.cpp
+[36/59] Compile [x64] XAISTT_HasPathToActor.cpp
+[37/59] Compile [x64] XAISTT_IsMovingTowardLocation.cpp
+[38/59] Compile [x64] XAISTT_HasPathToLocation.cpp
+[39/59] Compile [x64] XAISTT_IsOnNavigation.cpp
+[40/59] Compile [x64] XAISTT_PauseActiveMovement.cpp
+[41/59] Compile [x64] XAISTT_MoveTo.cpp
+[42/59] Compile [x64] XAISTT_ProjectPointToNavigation.cpp
+[43/59] Compile [x64] XAISTT_SetMaxFlySpeed.cpp
+[44/59] Compile [x64] XAISTT_SetMaxWalkSpeed.cpp
+[45/59] Compile [x64] XAISTT_SetEnableAvoidance.cpp
+[46/59] Compile [x64] XAISTT_SetOrientRotationToMovement.cpp
+[47/59] Compile [x64] XAITaskObject.cpp
+[48/59] Compile [x64] XAISTT_StopActiveMovement.cpp
+[49/59] Compile [x64] XAISTT_UnpauseActiveMovement.cpp
+[50/59] Compile [x64] XAITickableTaskObject.cpp
+[51/59] Compile [x64] Module.XAIEditor.cpp
+[52/59] Compile [x64] XAIEditor.cpp
+[53/59] Compile [x64] XAITracerVisualizer.cpp
+[54/59] Link [x64] UnrealEditor-XAIEditor.lib
+[55/59] Compile [x64] XAIWorldSubsystem.cpp
+B:\UnrealEngine\UE_5.9\Engine\Source\Runtime\AIModule\Public\HierarchicalHashGrid2D.h(96,14): error C2079: 'THierarchicalHashGrid2D<2,4,FMassEntityHandle>::FItem::ID' uses undefined struct 'FMassEntityHandle'
+		ItemIDType ID = 0;			/** External item ID */
+		           ^
+B:\UnrealEngine\UE_5.9\Engine\Source\Runtime\AIModule\Public\HierarchicalHashGrid2D.h(96,14): note: the template instantiation context (the oldest one first) is
+B:\Projects\XAIDemo\Builds\XAI\HostProject\Plugins\XAI\Source\XAI\Public\XAIWorldSubsystem.h(77,21): note: see reference to class template instantiation 'THierarchicalHashGrid2D<2,4,FMassEntityHandle>' being compiled
+    FXAISpatialGrid AvoidanceSpatialGrid;
+                    ^
+B:\UnrealEngine\UE_5.9\Engine\Source\Runtime\AIModule\Public\HierarchicalHashGrid2D.h(635,22): note: see reference to class template instantiation 'TSparseArray<THierarchicalHashGrid2D<2,4,FMassEntityHandle>::FItem,FDefaultSparseArrayAllocator>' being compiled
+	TSparseArray<FItem> Items;						/** TSparseArray uses freelist to recycled used items. */
+	                    ^
+B:\UnrealEngine\UE_5.9\Engine\Source\Runtime\AIModule\Public\HierarchicalHashGrid2D.h(94,9): note: while compiling class 'THierarchicalHashGrid2D<2,4,FMassEntityHandle>::FItem'
+	struct FItem
+	       ^
+Total time in Unreal Build Accelerator local executor: 72.89 seconds
+
+Result: Failed (OtherCompilationError)
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 32.4kb
+Took 83,71s to run dotnet.exe, ExitCode=6
+UnrealBuildTool failed. See log for more details. (C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealEditor-Win64-Development.txt)
+AutomationTool executed for 0h 1m 24s
+AutomationTool exiting with ExitCode=6 (6)
+BUILD FAILED
+Running AutomationTool...
+Using bundled DotNet SDK version: 10.0 win-x64
+Starting AutomationTool...
+Parsing command line: BuildPlugin -Plugin="B:\Projects\XAIDemo\Plugins\XAI\XAI.uplugin  " -Package=B:\Projects\XAIDemo\Builds\XAI -Rocket -2019
+Initializing script modules...
+Total script module initialization time: 0.19 s.
+Using B:\VisualStudio\Community\MSBuild\Current\Bin\MSBuild.exe
+Executing commands...
+Copying 340 file(s) using max 64 thread(s)
+Reading plugin from B:\Projects\XAIDemo\Builds\XAI\HostProject\Plugins\XAI\XAI.uplugin...
+Building plugin for host platforms: Win64
+Running: B:\UnrealEngine\UE_5.9\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.9\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealEditor Win64 Development -Project="B:\Projects\XAIDemo\Builds\XAI\HostProject\HostProject.uproject" -plugin="B:\Projects\XAIDemo\Builds\XAI\HostProject\Plugins\XAI\XAI.uplugin" -noubtmakefiles -manifest="B:\Projects\XAIDemo\Builds\XAI\HostProject\Saved\Manifest-UnrealEditor-Win64-Development.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealEditor-Win64-Development.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealEditor-Win64-Development.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+UbaServer - Listening on 0.0.0.0:1345
+Creating makefile for UnrealEditor (no existing makefile)
+Warning: Plugin 'Fab' does not list plugin 'ToolsetRegistry' as a dependency, but module 'FabToolset' depends on module 'ToolsetRegistry'.
+UHT compiled-in object format Default
+Writing manifest to B:\Projects\XAIDemo\Builds\XAI\HostProject\Saved\Manifest-UnrealEditor-Win64-Development.xml
+Building UnrealEditor...
+===== Toolchain Information =====
+Using ISPC compiler (B:\UnrealEngine\UE_5.9\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
+Using Visual Studio 14.44.35230 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from XAIEditor unity file: XAIEditor.cpp, XAITracerVisualizer.cpp
+[Adaptive Build] Excluded from XAI unity file: XAI.cpp, XAIActor.cpp, XAIAnimInstance.cpp, XAIAsyncAction.cpp, XAIFunctionLibrary.cpp, XAIGameViewportClient.cpp, XAIMovementComponent.cpp, XAINavigationQueryFilter.cpp, XAIProcessor.cpp, XAITaskObject.cpp, XAITickableTaskObject.cpp, XAIWorldSubsystem.cpp, XAIFollowToActorAsyncAction.cpp, XAIFollowToActorProcessor.cpp, XAIMoveToAsyncAction.cpp, XAIMoveToProcessor.cpp, XAIMoveTowardLocationAsyncAction.cpp, XAIMoveTowardLocationProcessor.cpp, XAISTT_DirectlyMoveInLocation.cpp, XAISTT_FindLocationInConeFromActor.cpp, XAISTT_FindLocationInConeFromLocation.cpp, XAISTT_FollowToActor.cpp, XAISTT_GetRandomLocation.cpp, XAISTT_HasPathToActor.cpp, XAISTT_HasPathToLocation.cpp, XAISTT_IsFollowingActor.cpp, XAISTT_IsMovingTo.cpp, XAISTT_IsMovingTowardLocation.cpp, XAISTT_IsOnNavigation.cpp, XAISTT_MoveTo.cpp, XAISTT_PauseActiveMovement.cpp, XAISTT_ProjectPointToNavigation.cpp, XAISTT_SetEnableAvoidance.cpp, XAISTT_SetMaxFlySpeed.cpp, XAISTT_SetMaxWalkSpeed.cpp, XAISTT_SetOrientRotationToMovement.cpp, XAISTT_StopActiveMovement.cpp, XAISTT_UnpauseActiveMovement.cpp, XAISTC_HasActiveMovement.cpp, XAISTC_HasFloor.cpp, XAISTC_IsActiveMovementPaused.cpp, XAISTC_IsFalling.cpp, XAISTC_IsFlying.cpp, XAISTC_IsFollowingActor.cpp, XAISTC_IsMovingTo.cpp, XAISTC_IsMovingTowardLocation.cpp, XAISTC_IsWalking.cpp
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 59 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 63.91 GB physical, 25.22 GB/67.91 GB committed
+  UBA Storage capacity 40 GB
+[1/59] Compile Resource [x64] Default.rc2
+[2/59] Compile Resource [x64] Default.rc2
+[3/59] Compile [x64] SharedPCH.UnrealEd.Cpp20.cpp
+[4/59] Compile [x64] XAI.cpp
+[5/59] Compile [x64] XAIAsyncAction.cpp
+[6/59] Compile [x64] XAIAnimInstance.cpp
+[7/59] Compile [x64] XAIFollowToActorAsyncAction.cpp
+[8/59] Compile [x64] XAIFollowToActorProcessor.cpp
+[9/59] Compile [x64] XAIGameViewportClient.cpp
+[10/59] Compile [x64] XAIMoveToAsyncAction.cpp
+[11/59] Compile [x64] Module.XAI.cpp
+[12/59] Compile [x64] XAIMoveToProcessor.cpp
+[13/59] Compile [x64] XAIMoveTowardLocationAsyncAction.cpp
+[14/59] Compile [x64] XAIMoveTowardLocationProcessor.cpp
+[15/59] Compile [x64] XAIMovementComponent.cpp
+[16/59] Compile [x64] XAIFunctionLibrary.cpp
+[17/59] Compile [x64] XAINavigationQueryFilter.cpp
+[18/59] Compile [x64] XAISTC_HasActiveMovement.cpp
+[19/59] Compile [x64] XAISTC_HasFloor.cpp
+[20/59] Compile [x64] XAISTC_IsActiveMovementPaused.cpp
+[21/59] Compile [x64] XAIProcessor.cpp
+[22/59] Compile [x64] XAISTC_IsFalling.cpp
+[23/59] Compile [x64] XAISTC_IsFlying.cpp
+[24/59] Compile [x64] XAIActor.cpp
+[25/59] Compile [x64] XAISTC_IsFollowingActor.cpp
+[26/59] Compile [x64] XAISTC_IsMovingTo.cpp
+[27/59] Compile [x64] XAISTC_IsMovingTowardLocation.cpp
+[28/59] Compile [x64] XAISTC_IsWalking.cpp
+[29/59] Compile [x64] XAISTT_DirectlyMoveInLocation.cpp
+[30/59] Compile [x64] XAISTT_FindLocationInConeFromActor.cpp
+[31/59] Compile [x64] XAISTT_FindLocationInConeFromLocation.cpp
+[32/59] Compile [x64] XAISTT_FollowToActor.cpp
+[33/59] Compile [x64] XAISTT_GetRandomLocation.cpp
+[34/59] Compile [x64] XAISTT_IsFollowingActor.cpp
+[35/59] Compile [x64] XAISTT_IsMovingTo.cpp
+[36/59] Compile [x64] XAISTT_HasPathToActor.cpp
+[37/59] Compile [x64] XAISTT_IsMovingTowardLocation.cpp
+[38/59] Compile [x64] XAISTT_HasPathToLocation.cpp
+[39/59] Compile [x64] XAISTT_IsOnNavigation.cpp
+[40/59] Compile [x64] XAISTT_PauseActiveMovement.cpp
+[41/59] Compile [x64] XAISTT_MoveTo.cpp
+[42/59] Compile [x64] XAISTT_SetMaxFlySpeed.cpp
+[43/59] Compile [x64] XAISTT_SetMaxWalkSpeed.cpp
+[44/59] Compile [x64] XAISTT_ProjectPointToNavigation.cpp
+[45/59] Compile [x64] XAISTT_SetEnableAvoidance.cpp
+[46/59] Compile [x64] XAITaskObject.cpp
+[47/59] Compile [x64] XAISTT_SetOrientRotationToMovement.cpp
+[48/59] Compile [x64] XAISTT_StopActiveMovement.cpp
+[49/59] Compile [x64] XAISTT_UnpauseActiveMovement.cpp
+[50/59] Compile [x64] XAITickableTaskObject.cpp
+[51/59] Compile [x64] Module.XAIEditor.cpp
+[52/59] Compile [x64] XAIEditor.cpp
+[53/59] Compile [x64] XAITracerVisualizer.cpp
+[54/59] Link [x64] UnrealEditor-XAIEditor.lib
+[55/59] Compile [x64] XAIWorldSubsystem.cpp
+[56/59] Link [x64] UnrealEditor-XAI.lib
+[57/59] Link [x64] UnrealEditor-XAIEditor.dll
+[58/59] Link [x64] UnrealEditor-XAI.dll
+[59/59] WriteMetadata UnrealEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 76.14 seconds
+Output binary: B:\UnrealEngine\UE_5.9\Engine\Binaries\Win64\UnrealEditor.exe
+
+Result: Succeeded
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 31.8kb
+Took 85,90s to run dotnet.exe, ExitCode=0
+Building plugin for target platforms: Win64
+Running: B:\UnrealEngine\UE_5.9\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.9\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealGame Win64 Development -Project="B:\Projects\XAIDemo\Builds\XAI\HostProject\HostProject.uproject" -plugin="B:\Projects\XAIDemo\Builds\XAI\HostProject\Plugins\XAI\XAI.uplugin" -noubtmakefiles -manifest="B:\Projects\XAIDemo\Builds\XAI\HostProject\Saved\Manifest-UnrealGame-Win64-Development.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealGame-Win64-Development.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealGame-Win64-Development.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+UbaServer - Listening on 0.0.0.0:1345
+Creating makefile for UnrealGame (no existing makefile)
+UHT compiled-in object format Default
+Writing manifest to B:\Projects\XAIDemo\Builds\XAI\HostProject\Saved\Manifest-UnrealGame-Win64-Development.xml
+Building UnrealGame...
+===== Toolchain Information =====
+Using ISPC compiler (B:\UnrealEngine\UE_5.9\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
+Using Visual Studio 14.44.35230 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from XAI unity file: XAI.cpp, XAIActor.cpp, XAIAnimInstance.cpp, XAIAsyncAction.cpp, XAIFunctionLibrary.cpp, XAIGameViewportClient.cpp, XAIMovementComponent.cpp, XAINavigationQueryFilter.cpp, XAIProcessor.cpp, XAITaskObject.cpp, XAITickableTaskObject.cpp, XAIWorldSubsystem.cpp, XAIFollowToActorAsyncAction.cpp, XAIFollowToActorProcessor.cpp, XAIMoveToAsyncAction.cpp, XAIMoveToProcessor.cpp, XAIMoveTowardLocationAsyncAction.cpp, XAIMoveTowardLocationProcessor.cpp, XAISTT_DirectlyMoveInLocation.cpp, XAISTT_FindLocationInConeFromActor.cpp, XAISTT_FindLocationInConeFromLocation.cpp, XAISTT_FollowToActor.cpp, XAISTT_GetRandomLocation.cpp, XAISTT_HasPathToActor.cpp, XAISTT_HasPathToLocation.cpp, XAISTT_IsFollowingActor.cpp, XAISTT_IsMovingTo.cpp, XAISTT_IsMovingTowardLocation.cpp, XAISTT_IsOnNavigation.cpp, XAISTT_MoveTo.cpp, XAISTT_PauseActiveMovement.cpp, XAISTT_ProjectPointToNavigation.cpp, XAISTT_SetEnableAvoidance.cpp, XAISTT_SetMaxFlySpeed.cpp, XAISTT_SetMaxWalkSpeed.cpp, XAISTT_SetOrientRotationToMovement.cpp, XAISTT_StopActiveMovement.cpp, XAISTT_UnpauseActiveMovement.cpp, XAISTC_HasActiveMovement.cpp, XAISTC_HasFloor.cpp, XAISTC_IsActiveMovementPaused.cpp, XAISTC_IsFalling.cpp, XAISTC_IsFlying.cpp, XAISTC_IsFollowingActor.cpp, XAISTC_IsMovingTo.cpp, XAISTC_IsMovingTowardLocation.cpp, XAISTC_IsWalking.cpp
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 48 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 63.91 GB physical, 24.5 GB/67.91 GB committed
+  UBA Storage capacity 40 GB
+[1/48] Compile [x64] XAI.cpp
+[2/48] Compile [x64] XAIAsyncAction.cpp
+[3/48] Compile [x64] XAIFollowToActorAsyncAction.cpp
+[4/48] Compile [x64] XAIAnimInstance.cpp
+[5/48] Compile [x64] XAIFollowToActorProcessor.cpp
+[6/48] Compile [x64] XAIGameViewportClient.cpp
+[7/48] Compile [x64] XAIMoveToAsyncAction.cpp
+[8/48] Compile [x64] XAIMoveTowardLocationAsyncAction.cpp
+[9/48] Compile [x64] XAIFunctionLibrary.cpp
+[10/48] Compile [x64] XAIMoveTowardLocationProcessor.cpp
+[11/48] Compile [x64] Module.XAI.cpp
+[12/48] Compile [x64] XAIMoveToProcessor.cpp
+[13/48] Compile [x64] XAINavigationQueryFilter.cpp
+[14/48] Compile [x64] XAISTC_HasActiveMovement.cpp
+[15/48] Compile [x64] XAIActor.cpp
+[16/48] Compile [x64] XAIMovementComponent.cpp
+[17/48] Compile [x64] XAISTC_HasFloor.cpp
+[18/48] Compile [x64] XAISTC_IsActiveMovementPaused.cpp
+[19/48] Compile [x64] XAISTC_IsFalling.cpp
+[20/48] Compile [x64] XAIProcessor.cpp
+[21/48] Compile [x64] XAISTC_IsFlying.cpp
+[22/48] Compile [x64] XAISTC_IsFollowingActor.cpp
+[23/48] Compile [x64] XAISTC_IsMovingTo.cpp
+[24/48] Compile [x64] XAISTC_IsWalking.cpp
+[25/48] Compile [x64] XAISTC_IsMovingTowardLocation.cpp
+[26/48] Compile [x64] XAISTT_DirectlyMoveInLocation.cpp
+[27/48] Compile [x64] XAISTT_FindLocationInConeFromActor.cpp
+[28/48] Compile [x64] XAISTT_FindLocationInConeFromLocation.cpp
+[29/48] Compile [x64] XAISTT_FollowToActor.cpp
+[30/48] Compile [x64] XAISTT_GetRandomLocation.cpp
+[31/48] Compile [x64] XAISTT_IsFollowingActor.cpp
+[32/48] Compile [x64] XAISTT_HasPathToActor.cpp
+[33/48] Compile [x64] XAISTT_HasPathToLocation.cpp
+[34/48] Compile [x64] XAISTT_IsMovingTo.cpp
+[35/48] Compile [x64] XAISTT_IsMovingTowardLocation.cpp
+[36/48] Compile [x64] XAISTT_MoveTo.cpp
+[37/48] Compile [x64] XAISTT_IsOnNavigation.cpp
+[38/48] Compile [x64] XAISTT_PauseActiveMovement.cpp
+[39/48] Compile [x64] XAISTT_ProjectPointToNavigation.cpp
+[40/48] Compile [x64] XAISTT_SetMaxFlySpeed.cpp
+[41/48] Compile [x64] XAISTT_SetMaxWalkSpeed.cpp
+[42/48] Compile [x64] XAISTT_SetEnableAvoidance.cpp
+[43/48] Compile [x64] XAISTT_SetOrientRotationToMovement.cpp
+[44/48] Compile [x64] XAISTT_StopActiveMovement.cpp
+[45/48] Compile [x64] XAISTT_UnpauseActiveMovement.cpp
+[46/48] Compile [x64] XAITickableTaskObject.cpp
+[47/48] Compile [x64] XAITaskObject.cpp
+[48/48] Compile [x64] XAIWorldSubsystem.cpp
+
+Total time in Unreal Build Accelerator local executor: 74.54 seconds
+Output binary: B:\UnrealEngine\UE_5.9\Engine\Binaries\Win64\UnrealGame.exe
+
+Result: Succeeded
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 28.5kb
+Took 78,39s to run dotnet.exe, ExitCode=0
+Running: B:\UnrealEngine\UE_5.9\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.9\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealGame Win64 Shipping -Project="B:\Projects\XAIDemo\Builds\XAI\HostProject\HostProject.uproject" -plugin="B:\Projects\XAIDemo\Builds\XAI\HostProject\Plugins\XAI\XAI.uplugin" -noubtmakefiles -manifest="B:\Projects\XAIDemo\Builds\XAI\HostProject\Saved\Manifest-UnrealGame-Win64-Shipping.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealGame-Win64-Shipping.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealGame-Win64-Shipping.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+UbaServer - Listening on 0.0.0.0:1345
+Creating makefile for UnrealGame (no existing makefile)
+Writing manifest to B:\Projects\XAIDemo\Builds\XAI\HostProject\Saved\Manifest-UnrealGame-Win64-Shipping.xml
+Building UnrealGame...
+===== Toolchain Information =====
+Using ISPC compiler (B:\UnrealEngine\UE_5.9\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
+Using Visual Studio 14.44.35230 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from XAI unity file: XAI.cpp, XAIActor.cpp, XAIAnimInstance.cpp, XAIAsyncAction.cpp, XAIFunctionLibrary.cpp, XAIGameViewportClient.cpp, XAIMovementComponent.cpp, XAINavigationQueryFilter.cpp, XAIProcessor.cpp, XAITaskObject.cpp, XAITickableTaskObject.cpp, XAIWorldSubsystem.cpp, XAIFollowToActorAsyncAction.cpp, XAIFollowToActorProcessor.cpp, XAIMoveToAsyncAction.cpp, XAIMoveToProcessor.cpp, XAIMoveTowardLocationAsyncAction.cpp, XAIMoveTowardLocationProcessor.cpp, XAISTT_DirectlyMoveInLocation.cpp, XAISTT_FindLocationInConeFromActor.cpp, XAISTT_FindLocationInConeFromLocation.cpp, XAISTT_FollowToActor.cpp, XAISTT_GetRandomLocation.cpp, XAISTT_HasPathToActor.cpp, XAISTT_HasPathToLocation.cpp, XAISTT_IsFollowingActor.cpp, XAISTT_IsMovingTo.cpp, XAISTT_IsMovingTowardLocation.cpp, XAISTT_IsOnNavigation.cpp, XAISTT_MoveTo.cpp, XAISTT_PauseActiveMovement.cpp, XAISTT_ProjectPointToNavigation.cpp, XAISTT_SetEnableAvoidance.cpp, XAISTT_SetMaxFlySpeed.cpp, XAISTT_SetMaxWalkSpeed.cpp, XAISTT_SetOrientRotationToMovement.cpp, XAISTT_StopActiveMovement.cpp, XAISTT_UnpauseActiveMovement.cpp, XAISTC_HasActiveMovement.cpp, XAISTC_HasFloor.cpp, XAISTC_IsActiveMovementPaused.cpp, XAISTC_IsFalling.cpp, XAISTC_IsFlying.cpp, XAISTC_IsFollowingActor.cpp, XAISTC_IsMovingTo.cpp, XAISTC_IsMovingTowardLocation.cpp, XAISTC_IsWalking.cpp
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 48 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 63.91 GB physical, 24.57 GB/67.91 GB committed
+  UBA Storage capacity 40 GB
+[1/48] Compile [x64] XAI.cpp
+[2/48] Compile [x64] XAIAsyncAction.cpp
+[3/48] Compile [x64] XAIAnimInstance.cpp
+[4/48] Compile [x64] XAIFollowToActorAsyncAction.cpp
+[5/48] Compile [x64] XAIFollowToActorProcessor.cpp
+[6/48] Compile [x64] XAIGameViewportClient.cpp
+[7/48] Compile [x64] XAIMoveToAsyncAction.cpp
+[8/48] Compile [x64] XAIMoveTowardLocationAsyncAction.cpp
+[9/48] Compile [x64] XAIFunctionLibrary.cpp
+[10/48] Compile [x64] XAIMoveTowardLocationProcessor.cpp
+[11/48] Compile [x64] XAIMoveToProcessor.cpp
+[12/48] Compile [x64] Module.XAI.cpp
+[13/48] Compile [x64] XAINavigationQueryFilter.cpp
+[14/48] Compile [x64] XAISTC_HasActiveMovement.cpp
+[15/48] Compile [x64] XAIActor.cpp
+[16/48] Compile [x64] XAIMovementComponent.cpp
+[17/48] Compile [x64] XAISTC_HasFloor.cpp
+[18/48] Compile [x64] XAISTC_IsActiveMovementPaused.cpp
+[19/48] Compile [x64] XAISTC_IsFalling.cpp
+[20/48] Compile [x64] XAIProcessor.cpp
+[21/48] Compile [x64] XAISTC_IsFlying.cpp
+[22/48] Compile [x64] XAISTC_IsFollowingActor.cpp
+[23/48] Compile [x64] XAISTC_IsMovingTowardLocation.cpp
+[24/48] Compile [x64] XAISTC_IsMovingTo.cpp
+[25/48] Compile [x64] XAISTC_IsWalking.cpp
+[26/48] Compile [x64] XAISTT_DirectlyMoveInLocation.cpp
+[27/48] Compile [x64] XAISTT_FindLocationInConeFromActor.cpp
+[28/48] Compile [x64] XAISTT_FindLocationInConeFromLocation.cpp
+[29/48] Compile [x64] XAISTT_FollowToActor.cpp
+[30/48] Compile [x64] XAISTT_GetRandomLocation.cpp
+[31/48] Compile [x64] XAISTT_IsFollowingActor.cpp
+[32/48] Compile [x64] XAISTT_HasPathToLocation.cpp
+[33/48] Compile [x64] XAISTT_HasPathToActor.cpp
+[34/48] Compile [x64] XAISTT_IsMovingTo.cpp
+[35/48] Compile [x64] XAISTT_IsMovingTowardLocation.cpp
+[36/48] Compile [x64] XAISTT_MoveTo.cpp
+[37/48] Compile [x64] XAISTT_IsOnNavigation.cpp
+[38/48] Compile [x64] XAISTT_PauseActiveMovement.cpp
+[39/48] Compile [x64] XAISTT_ProjectPointToNavigation.cpp
+[40/48] Compile [x64] XAISTT_SetMaxFlySpeed.cpp
+[41/48] Compile [x64] XAISTT_SetEnableAvoidance.cpp
+[42/48] Compile [x64] XAISTT_SetMaxWalkSpeed.cpp
+[43/48] Compile [x64] XAISTT_SetOrientRotationToMovement.cpp
+[44/48] Compile [x64] XAISTT_StopActiveMovement.cpp
+[45/48] Compile [x64] XAITickableTaskObject.cpp
+[46/48] Compile [x64] XAISTT_UnpauseActiveMovement.cpp
+[47/48] Compile [x64] XAITaskObject.cpp
+[48/48] Compile [x64] XAIWorldSubsystem.cpp
+
+Total time in Unreal Build Accelerator local executor: 57.90 seconds
+Output binary: B:\UnrealEngine\UE_5.9\Engine\Binaries\Win64\UnrealGame-Win64-Shipping.exe
+
+Result: Succeeded
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 25.9kb
+Took 59,90s to run dotnet.exe, ExitCode=0
+Reading filter rules from B:\Projects\XAIDemo\Builds\XAI\HostProject\Plugins\XAI\Config\FilterPlugin.ini
+Loading FilterPluginWin64.ini
+BUILD SUCCESSFUL
+AutomationTool executed for 0h 3m 45s
+AutomationTool exiting with ExitCode=0 (Success)
