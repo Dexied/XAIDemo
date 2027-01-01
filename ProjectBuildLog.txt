@@ -1,2 +1,0 @@
-﻿Using bundled DotNet SDK version: 10.0 win-x64
-Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" -projectfiles -project=B:\Projects\XAIDemo\XAIDemo.uproject -game -engine
